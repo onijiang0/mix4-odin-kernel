@@ -68,6 +68,12 @@ ksu-module/                   KernelSU 系
   README.md
 ```
 
+## 完整排查记录
+
+[`CASE-STUDY.md`](CASE-STUDY.md) 记录了从现象到验证的全过程：怎么定位到中断线程、反汇编找到热路径、为什么选 inline hook 而不是 disable_irq、踩过的 9 个坑、以及 patch.ko 的逐字节复现过程。
+
+如果只是想用，看各子目录的 README 就够；如果想知道为什么这么设计、或者要移植到别的机型，先读案例记录。
+
 ## 验证方法
 
 ```sh
