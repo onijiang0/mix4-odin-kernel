@@ -1,0 +1,6 @@
+id=cindy_fts_guard
+name=FTS Empty FIFO Backoff (MIX 4)
+version=0.1-test
+versionCode=1
+author=Cindy
+description=Version-bound FTS empty FIFO backoff with one-boot failure guard. Experimental; reboot required. NOTE: patch.ko is NOT included in this repo, see README.
